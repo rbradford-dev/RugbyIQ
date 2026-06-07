@@ -47,3 +47,7 @@ desktop.ini
 !data/processed/.gitkeep
 !outputs/figures/.gitkeep
 !outputs/results/.gitkeep
+
+# secrets / raw caption downloads
+*cookies*.txt
+*.srv3
